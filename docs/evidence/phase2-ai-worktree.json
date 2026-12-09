@@ -18,7 +18,7 @@
   "different_files_and_regions": "0dc11553f0844145dd7605d51e1b4e19cddfa9e1",
   "conflict": "shared.txt heading via cherry-pick",
   "abort_recovered": "80124e6857f67589f0c9ddcfd33160ad5ee80862",
-  "resolved": "907df8ccf6c3ee77069c0542056a4b1c8f22b04a",
+  "resolved": "49dd65c0cd274be73fe7dca55ecdd8f14410b865",
   "operations": [
     {
       "folder": "base",
@@ -252,5 +252,148 @@
     "unstaged_diff": "diff --git a/left.txt b/left.txt\nindex 4fe8027..bdfd2b3 100644\n--- a/left.txt\n+++ b/left.txt\n@@ -1 +1 @@\n-left=base\n+left=pending-left\n",
     "staged_diff": "",
     "observed_by_second_agent": "left=pending-left"
+  },
+  "initial_resolution": {
+    "commit": "907df8ccf6c3ee77069c0542056a4b1c8f22b04a",
+    "result": "FAIL: exact readback found alpha missing",
+    "shared": "heading=agent-left+agent-right\n\n\n\n\nbeta=agent-right"
+  },
+  "resolved_verification": {
+    "left": "left=agent-left",
+    "right": "right=agent-right",
+    "shared": "heading=agent-left+agent-right\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+    "operations": [
+      {
+        "args": [
+          "show",
+          "907df8ccf6c3ee77069c0542056a4b1c8f22b04a:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-left+agent-right\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "switch",
+          "-c",
+          "integration-verified",
+          "80124e6857f67589f0c9ddcfd33160ad5ee80862"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Switched to a new branch 'integration-verified'"
+      },
+      {
+        "args": [
+          "cherry-pick",
+          "05f2134ed72d9f180d15af1c4f543cef5674e7e2"
+        ],
+        "exit": 1,
+        "stdout": "Auto-merging shared.txt\nCONFLICT (content): Merge conflict in shared.txt",
+        "stderr": "error: could not apply 05f2134... Edit shared heading in right worktree\nhint: After resolving the conflicts, mark them with\nhint: \"git add/rm <pathspec>\", then run\nhint: \"git cherry-pick --continue\".\nhint: You can instead skip this commit with \"git cherry-pick --skip\".\nhint: To abort and get back to the state before \"git cherry-pick\",\nhint: run \"git cherry-pick --abort\".\nhint: Disable this message with \"git config set advice.mergeConflict false\""
+      },
+      {
+        "args": [
+          "diff",
+          "--diff-filter=U",
+          "--name-only"
+        ],
+        "exit": 0,
+        "stdout": "shared.txt",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          ":2:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-left\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          ":3:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-right\nalpha=base\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "0dc11553f0844145dd7605d51e1b4e19cddfa9e1:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=base\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "add",
+          "shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "-c",
+          "core.editor=true",
+          "cherry-pick",
+          "--continue"
+        ],
+        "exit": 0,
+        "stdout": "[integration-verified 49dd65c] Edit shared heading in right worktree\n Author: Lab Agent Right <right@example.invalid>\n Date: Thu Dec 10 05:54:26 2026 +0900\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "rev-parse",
+          "HEAD"
+        ],
+        "exit": 0,
+        "stdout": "49dd65c0cd274be73fe7dca55ecdd8f14410b865",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "49dd65c0cd274be73fe7dca55ecdd8f14410b865:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-left+agent-right\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "49dd65c0cd274be73fe7dca55ecdd8f14410b865:left.txt"
+        ],
+        "exit": 0,
+        "stdout": "left=agent-left",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "49dd65c0cd274be73fe7dca55ecdd8f14410b865:right.txt"
+        ],
+        "exit": 0,
+        "stdout": "right=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "status",
+          "--porcelain"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    ]
   }
 }

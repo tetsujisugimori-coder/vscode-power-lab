@@ -7,7 +7,7 @@
 | I | 第1次のHEAD `d3e5d4c8803cdfbf62d282585b9b08ac226a57db`、tree `2c00e32bba986194995e3b61ae1c760c3b8bca73` を再取得・照合。台帳3/10、単体9/9。独立審査のP3修正済み、限定PASSを継承。正式CI未新設・PR起点0。第1次全体HOLD | 親担当／Git 2.56.1・Python 3.12.16・GitHub |
 | J | ギャラリア未接続。版・チャネル・拡張・認証とも実機観測0。読み取り票を再利用 | 実機未実施 |
 | K・L | 認証済みAgents開始・承認・拒否・停止・再開・復元・差分レビュー 0。手順と画面状態の模擬展示を作成 | 実機未実施。Work Cloudで試作 |
-| M | 実AI担当2体、別worktreeとブランチ。別ファイルと別行は統合成功。同一行は競合し、中止と手動解消を観測。共有フォルダーの未コミット差分も別担当が読取 | Work Cloudの2担当＋統合担当／Git 2.56.1 |
+| M | 実AI担当2体、別worktreeとブランチ。別ファイルと別行は統合成功。同一行は競合し、中止で復元。初回解消で欠けた別行を再試行で修正し、別cloneから全変更を照合。共有フォルダーの未コミット差分も別担当が読取 | Work Cloudの2担当＋統合担当／Git 2.56.1 |
 | N | Copilot、Agents window、Codex Agent Host、Codex拡張、Codex CLI、Gemini CLIの比較表。CloudのCodex CLI版確認 0.172.0-alpha.2。認証済み比較未実施 | 親担当／公式文書、CloudのCLI |
 | O | Tasks定義と共通ランナー。単体・デバッグ・JSON・Git・台帳・SHA-256を直接CLIで実行。PowerShell／統合端末／Tasks UI未実施 | 親担当／Python 3.12.16・Node 24.22.3・Git 2.56.1 |
 | P | 合成デバッグの正常・異常・例外。Node CLIと組込みデバッガーを観測。VS Code GUIと人間との同条件比較は未実施 | 親担当／Node 24.22.3、AIによる原因説明 |

@@ -83,7 +83,7 @@ window.VPL_DATA = {
       "environment": "第2次 Work Cloud／AI担当2体と統合担当",
       "procedure": "別worktreeで別ファイル・別行・同一行を2コミットに分け、順に統合",
       "result": "共有フォルダーで相手の未コミット変更を観測。別worktreeは別ファイル・別行を統合でき、同一行は競合し、中止・手動解消を確認しました。",
-      "failure": "Agents windowでの並列試験は未実施。終了した合成担当の作業履歴はコミットで再開できます。",
+      "failure": "初回の競合解消では隣接する別行が欠落。再試行後に、両担当の変更を別cloneから照合しました。Agents windowでの並列試験は未実施。",
       "caution": "作業ファイルが分かれても、同じOSの権限で別worktreeを読める場合があります。",
       "reproduce": "CLI対照を実行し、研究記録でAI担当の観測対象を確認する。",
       "education": "programming-learning-lab／Gemini-toranomaki",
