@@ -1,0 +1,92 @@
+{
+  "observed_on": "2026-12-09 JST",
+  "environment": "Work Cloud Chrome / https://vscode.dev/ / no workspace or account actions",
+  "measurement": "Elapsed from first input to accessibility confirmation unless noted",
+  "settings": [
+    {
+      "route": "mouse",
+      "ms": 2322,
+      "inputs": 2,
+      "displayed": true
+    },
+    {
+      "route": "shortcut",
+      "ms": 330,
+      "inputs": 1,
+      "displayed": true
+    },
+    {
+      "route": "palette",
+      "ms": 1396,
+      "inputs": 3,
+      "displayed": true
+    },
+    {
+      "route": "palette",
+      "ms": 1635,
+      "inputs": 3,
+      "displayed": true
+    },
+    {
+      "route": "shortcut",
+      "ms": 445,
+      "inputs": 1,
+      "displayed": true
+    },
+    {
+      "route": "mouse",
+      "inputs": 1,
+      "displayed": false,
+      "error": "Menu item absent from first observation"
+    },
+    {
+      "route": "mouse",
+      "ms": 2586,
+      "inputs": 2,
+      "displayed": true,
+      "note": "Includes initial accessibility observation"
+    }
+  ],
+  "accessible_settings_labels": [
+    "Search settings",
+    "Close Modal Editor (Escape)"
+  ],
+  "palette_agents": {
+    "query": "Agents Window",
+    "visible_results": [
+      "View: Copy Editor Group into New Window",
+      "View: Copy Editor into New Window",
+      "View: Move Editor Group into New Window",
+      "View: Move Editor into New Window",
+      "View: New Empty Editor Window"
+    ]
+  },
+  "palette_terminal": {
+    "query": "Terminal: Create New Terminal",
+    "visible_results": [
+      "Terminal: Focus on Terminal View",
+      "View: Toggle Terminal"
+    ]
+  },
+  "source": "Selected accessibility observations from the Work Cloud browser tool, transcribed into structured fields",
+  "browser_agents": {
+    "url": "https://vscode.dev/agents",
+    "visible": [
+      "New Session",
+      "Sessions",
+      "Customizations",
+      "Select Agent Host",
+      "Workspace",
+      "Sign in to use Agents"
+    ],
+    "sign_in_choices": [
+      "GitHub",
+      "Google",
+      "Apple",
+      "GHE.com"
+    ],
+    "send_enabled": false,
+    "authenticated": false,
+    "screenshot": "agents-signed-out.jpg"
+  }
+}

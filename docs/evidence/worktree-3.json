@@ -1,0 +1,253 @@
+{
+  "elapsed_ms": 79,
+  "observations": [
+    "shared-edit-visible",
+    "worktrees-clean-and-isolated",
+    "checkpoint-reopened",
+    "integration-conflict-observed",
+    "merge-abort-restored"
+  ],
+  "git_invocations": 28,
+  "operations": [
+    {
+      "directory": "repo",
+      "args": [
+        "init",
+        "--initial-branch=main"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "add",
+        "."
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "commit",
+        "-m",
+        "Synthetic baseline"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "diff",
+        "--name-only"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "worktree",
+        "add",
+        "-b",
+        "task-a",
+        "/tmp/vpl-5y_zu1g8/task-a",
+        "main"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "worktree",
+        "add",
+        "-b",
+        "task-b",
+        "/tmp/vpl-5y_zu1g8/task-b",
+        "main"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-b",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-b",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "add",
+        "notes.txt"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "commit",
+        "-m",
+        "Task A"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "branch",
+        "--show-current"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "rev-parse",
+        "task-a"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-a",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-b",
+      "args": [
+        "add",
+        "notes.txt"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "task-b",
+      "args": [
+        "commit",
+        "-m",
+        "Task B"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "merge",
+        "--ff-only",
+        "task-a"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "merge",
+        "--no-edit",
+        "task-b"
+      ],
+      "exit": 1
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "diff",
+        "--name-only",
+        "--diff-filter=U"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "merge",
+        "--abort"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "worktree",
+        "remove",
+        "/tmp/vpl-5y_zu1g8/task-a"
+      ],
+      "exit": 0
+    },
+    {
+      "directory": "repo",
+      "args": [
+        "worktree",
+        "remove",
+        "/tmp/vpl-5y_zu1g8/task-b"
+      ],
+      "exit": 0
+    }
+  ]
+}

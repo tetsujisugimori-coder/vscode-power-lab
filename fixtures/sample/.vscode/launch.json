@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Lab: Debug sample",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/sample.js",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
