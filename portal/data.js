@@ -30,7 +30,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/002-standard-workflows.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/002-standard-workflows.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -65,7 +65,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/001-agents-window.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/001-agents-window.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -96,7 +96,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/004-parallel-worktrees.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/004-parallel-worktrees.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -132,7 +132,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/003-cli-and-git.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/003-cli-and-git.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -167,7 +167,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/005-tasks-and-cli.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/005-tasks-and-cli.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -202,7 +202,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/006-debug-and-test.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/006-debug-and-test.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -241,7 +241,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/007-customization.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/007-customization.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -276,7 +276,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/008-galleria-agents.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/008-galleria-agents.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -316,7 +316,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/009-ai-routes.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/009-ai-routes.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -352,7 +352,7 @@ window.VPL_DATA = {
         ],
         [
           "GitHubの固定研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/010-execution-environments.md"
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7e2db559a2b9ee619065e4ff63d113044de3ede3/docs/research/010-execution-environments.md"
         ]
       ],
       "updated": "2026-12-10"
