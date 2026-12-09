@@ -29,8 +29,8 @@ window.VPL_DATA = {
           "https://github.com/tetsujisugimori-coder/vscode-power-lab/pull/3"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/002-standard-workflows.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/002-standard-workflows.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -64,8 +64,8 @@ window.VPL_DATA = {
           "https://github.com/tetsujisugimori-coder/vscode-power-lab/pull/3"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/001-agents-window.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/001-agents-window.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -95,8 +95,8 @@ window.VPL_DATA = {
           "https://github.com/tetsujisugimori-coder/vscode-power-lab/issues/2"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/004-parallel-worktrees.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/004-parallel-worktrees.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -131,8 +131,8 @@ window.VPL_DATA = {
           "https://github.com/tetsujisugimori-coder/vscode-power-lab/pull/3"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/003-cli-and-git.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/003-cli-and-git.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -166,8 +166,8 @@ window.VPL_DATA = {
           "https://code.visualstudio.com/docs/debugtest/tasks"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/005-tasks-and-cli.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/005-tasks-and-cli.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -201,8 +201,8 @@ window.VPL_DATA = {
           "https://code.visualstudio.com/docs/debugtest/debugging"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/006-debug-and-test.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/006-debug-and-test.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -240,8 +240,8 @@ window.VPL_DATA = {
           "https://code.visualstudio.com/docs/agent-customization/agent-plugins"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/007-customization.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/007-customization.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -275,8 +275,8 @@ window.VPL_DATA = {
           "https://code.visualstudio.com/docs/agents/run/agents-window"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/008-galleria-agents.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/008-galleria-agents.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -315,8 +315,8 @@ window.VPL_DATA = {
           "https://geminicli.com/docs/get-started/authentication/"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/009-ai-routes.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/009-ai-routes.md"
         ]
       ],
       "updated": "2026-12-10"
@@ -351,8 +351,8 @@ window.VPL_DATA = {
           "https://code.visualstudio.com/docs/remote/vscode-web"
         ],
         [
-          "GitHubの研究記録",
-          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/research/phase-2-portal/docs/research/010-execution-environments.md"
+          "GitHubの固定研究記録",
+          "https://github.com/tetsujisugimori-coder/vscode-power-lab/blob/7ea14400dd6afe2787554390c5dd00c53faabd07/docs/research/010-execution-environments.md"
         ]
       ],
       "updated": "2026-12-10"
