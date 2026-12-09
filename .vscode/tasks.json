@@ -1,0 +1,136 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "VPL: 開発サーバー",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-m",
+        "http.server",
+        "4176",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "portal"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: 単体試験",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "unit"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: デバッグ回帰",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "demo"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: Git状態",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "git"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: Git比較回帰",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "worktree"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: ログ取得",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "log",
+        "--output",
+        "vpl-local-log.json"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: JSON検証",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "json"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: SHA-256計算",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "hash"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: 証拠ファイル一覧",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "manifest",
+        "--output",
+        "vpl-local-manifest.json"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: 台帳検証",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "registry"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: ポータル静的検証",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/phase2_lab.py",
+        "portal"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VPL: 検査一式",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "VPL: 単体試験",
+        "VPL: デバッグ回帰",
+        "VPL: 台帳検証",
+        "VPL: ポータル静的検証",
+        "VPL: Git比較回帰"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

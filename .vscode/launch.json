@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "VPL: 削れた1行を追う",
+      "type": "pwa-node",
+      "request": "launch",
+      "program": "${workspaceFolder}/fixtures/phase2/debug-demo.js",
+      "args": ["faulty"],
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "VPL: 入力例外を追う",
+      "type": "pwa-node",
+      "request": "launch",
+      "program": "${workspaceFolder}/fixtures/phase2/debug-demo.js",
+      "args": ["exception"],
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}

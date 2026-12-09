@@ -30,3 +30,13 @@ python -m unittest discover -s tools
 ```
 
 教材の題材と実験結果を、AI活用・関連技術を扱う [Gemini-toranomaki](https://github.com/tetsujisugimori-coder/Gemini-toranomaki) と、プログラミング・開発環境の実践を扱う [programming-learning-lab](https://github.com/tetsujisugimori-coder/programming-learning-lab) に供給します。教材制作先は題材ごとに提案します。
+
+## 第2次研究・ポータル試作
+
+[研究ポータル](portal/index.html)は、展開した `portal/START-PORTAL.cmd` または `portal/index.html` から閲覧できます。表示・検索・模擬操作はブラウザーだけで動きます。リポジトリでは [研究成果](registry/research.json)・[教材候補](registry/education.json)・[ポータル記事データ](registry/portal.json)を管理します。記事データの更新後は `python tools/portal_data.py` でオフライン用データを更新します。
+
+所有者承認の研究範囲は、従来のVS Code、Agents window、AI並列開発、デバッグ、拡張、横断比較、教材への題材供給です。Codex Cloud LabとHachibei Labを加えた [横断研究の役割表](docs/related-research.md) を参照してください。Gemini-toranomakiには他社AIや関連技術の教材候補も供給します。
+
+[第2次研究成果・工程ログ](docs/phase2-report.md) · [ギャラリア実機の再開手順](docs/research/008-galleria-agents.md) · [ロードマップ](docs/roadmap.md) · [研究管理Issue #2](https://github.com/tetsujisugimori-coder/vscode-power-lab/issues/2)
+
+ローカル検査は `python tools/phase2_lab.py run-all`。Playwright導入済み環境では `python tools/portal_browser.py --engine chromium` と `python tools/portal_browser.py --engine webkit` でPC・携帯幅とfile起動を確認できます。GitHub上のHTML表示や公開デプロイに依存しません。

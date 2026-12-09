@@ -23,7 +23,11 @@ class RegistryTests(unittest.TestCase):
         path.write_text(json.dumps(rows), encoding="utf-8")
 
     def test_valid_registries(self):
-        self.assertEqual(validate(self.root), (3, 10))
+        expected = tuple(
+            len(json.loads((self.root / "registry" / f"{name}.json").read_text(encoding="utf-8")))
+            for name in ("research", "education")
+        )
+        self.assertEqual(validate(self.root), expected)
 
     def test_duplicate_research_id(self):
         self.edit("research", lambda rows: rows.append(rows[0]))

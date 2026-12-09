@@ -52,5 +52,102 @@
     ],
     "scope": "Work CloudのGit CLI対照のみ3反復。VS Code端末とAI認証・並列は未実施",
     "record": "docs/research/003-cli-and-git.md"
+  },
+  {
+    "id": "VPL-004",
+    "title": "2つのworktreeでAI担当を分ける",
+    "areas": [
+      "Git・リモート",
+      "AI・協働"
+    ],
+    "states": [
+      "実操作確認済み",
+      "比較実験済み",
+      "教材候補"
+    ],
+    "scope": "共有フォルダーで相手の未コミット変更を観測。別worktreeは別ファイル・別行を統合でき、同一行は競合し、中止・手動解消を確認しました。 Agents windowでの並列試験は未実施。終了した合成担当の作業履歴はコミットで再開できます。",
+    "record": "docs/research/004-parallel-worktrees.md"
+  },
+  {
+    "id": "VPL-005",
+    "title": "Tasksと同じコマンドを端末から実行",
+    "areas": [
+      "証拠・自動化",
+      "実行・デバッグ"
+    ],
+    "states": [
+      "実操作確認済み",
+      "比較実験済み",
+      "教材候補"
+    ],
+    "scope": "直接CLIを実行し、終了コードと標準出力を確認できるようにしました。 WindowsのPowerShell、統合端末、Tasks画面の実行は未実施。",
+    "record": "docs/research/005-tasks-and-cli.md"
+  },
+  {
+    "id": "VPL-006",
+    "title": "消えた1行をデバッグする",
+    "areas": [
+      "実行・デバッグ"
+    ],
+    "states": [
+      "実操作確認済み",
+      "比較実験済み",
+      "教材候補"
+    ],
+    "scope": "正常は5、故障経路は3、異常入力はTypeError。回帰試験で3経路を識別できます。 VS Codeデバッグ画面と人間の操作比較はギャラリアで再測定します。",
+    "record": "docs/research/006-debug-and-test.md"
+  },
+  {
+    "id": "VPL-007",
+    "title": "指示ファイル・Skills・Pluginsの適用範囲",
+    "areas": [
+      "設定・拡張",
+      "AI・協働"
+    ],
+    "states": [
+      "公式資料確認済み",
+      "教材候補"
+    ],
+    "scope": "製品ごとに読込条件が異なるため、台帳検証を再利用できる最小構成として実装しました。 実際のVS Codeでの認識、配布、MCP接続は未実施。",
+    "record": "docs/research/007-customization.md"
+  },
+  {
+    "id": "VPL-008",
+    "title": "承認・停止・再開を実機で観測",
+    "areas": [
+      "AI・協働"
+    ],
+    "states": [
+      "未調査",
+      "教材候補"
+    ],
+    "scope": "調査票を整備しました。ギャラリアでの認証済み実セッションは0件です。 実機接続・サインイン・利用可能なハーネスの判定が必要。",
+    "record": "docs/research/008-galleria-agents.md"
+  },
+  {
+    "id": "VPL-009",
+    "title": "Copilot・Codex・Geminiの入口を比較",
+    "areas": [
+      "AI・協働"
+    ],
+    "states": [
+      "公式資料確認済み",
+      "教材候補"
+    ],
+    "scope": "6経路を整理しました。モデル表示・契約別上限はギャラリアで確認する項目です。 三社の認証済み比較は未実施。Gemini CLIのAgents直接統合は参照した資料で未確認。",
+    "record": "docs/research/009-ai-routes.md"
+  },
+  {
+    "id": "VPL-010",
+    "title": "Web・デスクトップ・リモートの同条件比較",
+    "areas": [
+      "編集・移動",
+      "Git・リモート"
+    ],
+    "states": [
+      "未調査"
+    ],
+    "scope": "比較表に実行先と観測状態を登録しました。統一条件の試行は次回の候補です。 リモート接続の開始・iPhone引継ぎは未実施。",
+    "record": "docs/research/010-execution-environments.md"
   }
 ]
