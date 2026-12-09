@@ -1,0 +1,2 @@
+READY appears in the sample and this note.
+Open sample.js from the workspace root.

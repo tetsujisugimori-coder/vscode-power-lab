@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VPL-001",
+    "title": "Agents windowの徹底解剖",
+    "areas": [
+      "AI・協働",
+      "設定・拡張"
+    ],
+    "states": [
+      "公式資料確認済み",
+      "実操作確認済み",
+      "制約・不具合確認済み",
+      "教材候補"
+    ],
+    "scope": "Stable 1.150.0のCLI情報とブラウザー専用のサインイン画面。デスクトップ実機・実セッションは未実施",
+    "record": "docs/research/001-agents-window.md"
+  },
+  {
+    "id": "VPL-002",
+    "title": "VS Codeの標準機能再発見",
+    "areas": [
+      "編集・移動",
+      "設定・拡張",
+      "実行・デバッグ"
+    ],
+    "states": [
+      "公式資料確認済み",
+      "実操作確認済み",
+      "比較実験済み",
+      "再現性確認済み",
+      "教材候補"
+    ],
+    "scope": "Webの設定画面3経路。同一環境で反復、Windows未実施",
+    "record": "docs/research/002-standard-workflows.md"
+  },
+  {
+    "id": "VPL-003",
+    "title": "AIとCLIの統合開発環境",
+    "areas": [
+      "実行・デバッグ",
+      "Git・リモート",
+      "AI・協働",
+      "証拠・自動化"
+    ],
+    "states": [
+      "公式資料確認済み",
+      "実操作確認済み",
+      "比較実験済み",
+      "再現性確認済み",
+      "実用化候補",
+      "教材候補"
+    ],
+    "scope": "Work CloudのGit CLI対照のみ3反復。VS Code端末とAI認証・並列は未実施",
+    "record": "docs/research/003-cli-and-git.md"
+  }
+]
