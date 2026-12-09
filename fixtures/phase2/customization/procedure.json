@@ -1,0 +1,10 @@
+{
+  "goal": "Read and validate public lab registries",
+  "cwd": "repository root",
+  "preconditions": ["Python 3.10+", "Both checked-in registry files available"],
+  "allowed_scope": ["registry/research.json", "registry/education.json", "referenced docs/research records"],
+  "command": ["python", "tools/check_registry.py"],
+  "expected_observations": ["Exit 0", "Research and education counts"],
+  "failure_signals": ["Absent input", "Nonzero exit"],
+  "recovery": "Report the command and exit state and hand back; keep files unchanged."
+}

@@ -1,0 +1,399 @@
+{
+  "environment": "Work Cloud/Linux",
+  "git": "git version 2.56.1",
+  "execution": "2 Work Cloud AI agents plus integration operator",
+  "base": "fad3c0ce48c26f0788b0428e650a8ef078180be1",
+  "left": [
+    "00825d5ef884741d9b5247c3142dab4a29b57bdc",
+    "8e2ace7ef6e416cfa8db0e1905bb27a0bd405e34"
+  ],
+  "right": [
+    "047d12630f6d9d2d3431341f3db058701c77959f",
+    "05f2134ed72d9f180d15af1c4f543cef5674e7e2"
+  ],
+  "prechecks": [
+    "left saw right=base before/after",
+    "right saw left=base before/after"
+  ],
+  "different_files_and_regions": "0dc11553f0844145dd7605d51e1b4e19cddfa9e1",
+  "conflict": "shared.txt heading via cherry-pick",
+  "abort_recovered": "80124e6857f67589f0c9ddcfd33160ad5ee80862",
+  "resolved": "49dd65c0cd274be73fe7dca55ecdd8f14410b865",
+  "operations": [
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "fad3c0ce48c26f0788b0428e650a8ef078180be1",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "trial-left~1"
+      ],
+      "exit": 0,
+      "stdout": "00825d5ef884741d9b5247c3142dab4a29b57bdc",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "trial-right~1"
+      ],
+      "exit": 0,
+      "stdout": "047d12630f6d9d2d3431341f3db058701c77959f",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "trial-left"
+      ],
+      "exit": 0,
+      "stdout": "8e2ace7ef6e416cfa8db0e1905bb27a0bd405e34",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "trial-right"
+      ],
+      "exit": 0,
+      "stdout": "05f2134ed72d9f180d15af1c4f543cef5674e7e2",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "switch",
+        "-c",
+        "integration"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Switched to a new branch 'integration'"
+    },
+    {
+      "folder": "base",
+      "args": [
+        "merge",
+        "--ff-only",
+        "00825d5ef884741d9b5247c3142dab4a29b57bdc"
+      ],
+      "exit": 0,
+      "stdout": "Updating fad3c0c..00825d5\nFast-forward\n left.txt   | 2 +-\n shared.txt | 2 +-\n 2 files changed, 2 insertions(+), 2 deletions(-)",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "merge",
+        "--no-edit",
+        "047d12630f6d9d2d3431341f3db058701c77959f"
+      ],
+      "exit": 0,
+      "stdout": "Auto-merging shared.txt\nMerge made by the 'ort' strategy.\n right.txt  | 2 +-\n shared.txt | 2 +-\n 2 files changed, 2 insertions(+), 2 deletions(-)",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "0dc11553f0844145dd7605d51e1b4e19cddfa9e1",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "cherry-pick",
+        "8e2ace7ef6e416cfa8db0e1905bb27a0bd405e34"
+      ],
+      "exit": 0,
+      "stdout": "Auto-merging shared.txt\n[integration 80124e6] Edit heading for conflict trial\n Author: Lab Agent Left <left@example.invalid>\n Date: Thu Dec 10 05:54:13 2026 +0900\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "80124e6857f67589f0c9ddcfd33160ad5ee80862",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "cherry-pick",
+        "05f2134ed72d9f180d15af1c4f543cef5674e7e2"
+      ],
+      "exit": 1,
+      "stdout": "Auto-merging shared.txt\nCONFLICT (content): Merge conflict in shared.txt",
+      "stderr": "error: could not apply 05f2134... Edit shared heading in right worktree\nhint: After resolving the conflicts, mark them with\nhint: \"git add/rm <pathspec>\", then run\nhint: \"git cherry-pick --continue\".\nhint: You can instead skip this commit with \"git cherry-pick --skip\".\nhint: To abort and get back to the state before \"git cherry-pick\",\nhint: run \"git cherry-pick --abort\".\nhint: Disable this message with \"git config set advice.mergeConflict false\""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "diff",
+        "--diff-filter=U",
+        "--name-only"
+      ],
+      "exit": 0,
+      "stdout": "shared.txt",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "cherry-pick",
+        "--abort"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "80124e6857f67589f0c9ddcfd33160ad5ee80862",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "cherry-pick",
+        "05f2134ed72d9f180d15af1c4f543cef5674e7e2"
+      ],
+      "exit": 1,
+      "stdout": "Auto-merging shared.txt\nCONFLICT (content): Merge conflict in shared.txt",
+      "stderr": "error: could not apply 05f2134... Edit shared heading in right worktree\nhint: After resolving the conflicts, mark them with\nhint: \"git add/rm <pathspec>\", then run\nhint: \"git cherry-pick --continue\".\nhint: You can instead skip this commit with \"git cherry-pick --skip\".\nhint: To abort and get back to the state before \"git cherry-pick\",\nhint: run \"git cherry-pick --abort\".\nhint: Disable this message with \"git config set advice.mergeConflict false\""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "add",
+        "shared.txt"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "-c",
+        "core.editor=true",
+        "cherry-pick",
+        "--continue"
+      ],
+      "exit": 0,
+      "stdout": "[integration 907df8c] Edit shared heading in right worktree\n Author: Lab Agent Right <right@example.invalid>\n Date: Thu Dec 10 05:54:26 2026 +0900\n 1 file changed, 1 insertion(+), 2 deletions(-)",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "git version 2.56.1",
+      "stderr": ""
+    },
+    {
+      "folder": "base",
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "907df8ccf6c3ee77069c0542056a4b1c8f22b04a",
+      "stderr": ""
+    }
+  ],
+  "same_folder_control": {
+    "roles": "same two Work Cloud roles, writer and read-only observer",
+    "status": " M left.txt\n",
+    "unstaged_diff": "diff --git a/left.txt b/left.txt\nindex 4fe8027..bdfd2b3 100644\n--- a/left.txt\n+++ b/left.txt\n@@ -1 +1 @@\n-left=base\n+left=pending-left\n",
+    "staged_diff": "",
+    "observed_by_second_agent": "left=pending-left"
+  },
+  "initial_resolution": {
+    "commit": "907df8ccf6c3ee77069c0542056a4b1c8f22b04a",
+    "result": "FAIL: exact readback found alpha missing",
+    "shared": "heading=agent-left+agent-right\n\n\n\n\nbeta=agent-right"
+  },
+  "resolved_verification": {
+    "left": "left=agent-left",
+    "right": "right=agent-right",
+    "shared": "heading=agent-left+agent-right\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+    "operations": [
+      {
+        "args": [
+          "show",
+          "907df8ccf6c3ee77069c0542056a4b1c8f22b04a:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-left+agent-right\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "switch",
+          "-c",
+          "integration-verified",
+          "80124e6857f67589f0c9ddcfd33160ad5ee80862"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Switched to a new branch 'integration-verified'"
+      },
+      {
+        "args": [
+          "cherry-pick",
+          "05f2134ed72d9f180d15af1c4f543cef5674e7e2"
+        ],
+        "exit": 1,
+        "stdout": "Auto-merging shared.txt\nCONFLICT (content): Merge conflict in shared.txt",
+        "stderr": "error: could not apply 05f2134... Edit shared heading in right worktree\nhint: After resolving the conflicts, mark them with\nhint: \"git add/rm <pathspec>\", then run\nhint: \"git cherry-pick --continue\".\nhint: You can instead skip this commit with \"git cherry-pick --skip\".\nhint: To abort and get back to the state before \"git cherry-pick\",\nhint: run \"git cherry-pick --abort\".\nhint: Disable this message with \"git config set advice.mergeConflict false\""
+      },
+      {
+        "args": [
+          "diff",
+          "--diff-filter=U",
+          "--name-only"
+        ],
+        "exit": 0,
+        "stdout": "shared.txt",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          ":2:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-left\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          ":3:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-right\nalpha=base\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "0dc11553f0844145dd7605d51e1b4e19cddfa9e1:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=base\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "add",
+          "shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "-c",
+          "core.editor=true",
+          "cherry-pick",
+          "--continue"
+        ],
+        "exit": 0,
+        "stdout": "[integration-verified 49dd65c] Edit shared heading in right worktree\n Author: Lab Agent Right <right@example.invalid>\n Date: Thu Dec 10 05:54:26 2026 +0900\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "rev-parse",
+          "HEAD"
+        ],
+        "exit": 0,
+        "stdout": "49dd65c0cd274be73fe7dca55ecdd8f14410b865",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "49dd65c0cd274be73fe7dca55ecdd8f14410b865:shared.txt"
+        ],
+        "exit": 0,
+        "stdout": "heading=agent-left+agent-right\nalpha=agent-left\n\n\n\n\nbeta=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "49dd65c0cd274be73fe7dca55ecdd8f14410b865:left.txt"
+        ],
+        "exit": 0,
+        "stdout": "left=agent-left",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "show",
+          "49dd65c0cd274be73fe7dca55ecdd8f14410b865:right.txt"
+        ],
+        "exit": 0,
+        "stdout": "right=agent-right",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "status",
+          "--porcelain"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    ]
+  }
+}

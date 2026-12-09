@@ -1,0 +1,46 @@
+name: Phase 2 research verification
+
+on:
+  pull_request:
+    types: [labeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phase2-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    if: github.event.label.name == 'ci:verified' && github.event.pull_request.head.repo.full_name == github.repository
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Identify fixed input and tools
+        run: |
+          git rev-parse HEAD HEAD^{tree}
+          python --version
+          node --version
+          git --version
+        shell: bash
+      - name: Run unit, JSON, portal and worktree checks
+        run: python tools/phase2_lab.py run-all
+      - name: Install browser drivers
+        if: runner.os == 'Linux'
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium webkit
+      - name: Verify browser behavior
+        if: runner.os == 'Linux'
+        run: |
+          python tools/portal_browser.py --engine chromium
+          python tools/portal_browser.py --engine webkit

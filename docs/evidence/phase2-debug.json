@@ -1,0 +1,47 @@
+{
+  "environment": "Work Cloud/Linux",
+  "node": "v24.22.3",
+  "inspector": [
+    {
+      "command": "setBreakpoint('fixtures/phase2/debug-demo.js', 9)",
+      "output": "setBreakpoint('fixtures/phase2/debug-demo.js', 9)\n  4 const mode = process.argv[2] ?? \"healthy\";\n  5 const rows = mode === \"exception\" ? [{ quantity: \"two\" }] : [{ quantity: 2 }, { quantity: 3 }];\n  6 const showStep = ({ quantity, total }) => console.log(JSON.stringify({ quantity, total }));\n  7 // Intentional defect: the faulty route omits the first row.\n  8 const selected = mode === \"faulty\" ? rows.slice(1) : rows;\n> 9 const actual = totalQuantities(selected, showStep);\n 10 console.log(\"actual=\" + actual + \" expected=5\");\n 11 if (actual !== 5) process.exitCode = 1;\n 12"
+    },
+    {
+      "command": "cont",
+      "output": "break in fixtures/phase2/debug-demo.js:9 \n  7 // Intentional defect: the faulty route omits the first row.\n  8 const selected = mode === \"faulty\" ? rows.slice(1) : rows;\n> 9 const actual = totalQuantities(selected, showStep);\n 10 console.log(\"actual=\" + actual + \" expected=5\");\n 11 if (actual !== 5) process.exitCode = 1;"
+    },
+    {
+      "command": "exec rows.length",
+      "output": "exec rows.length\n2"
+    },
+    {
+      "command": "exec selected.length",
+      "output": "exec selected.length\n1"
+    },
+    {
+      "command": "step",
+      "output": "step in fixtures/phase2/format.js:4 \n  2 \n  3 function totalQuantities(rows, step = () => {}) {\n> 4   if (!Array.isArray(rows) || rows.some((row) => !Number.isSafeInteger(row?.quantity) || row.quantity < 0)) {\n  5     throw new TypeError(\"quantity must be a non-negative safe integer\");\n  6   }"
+    },
+    {
+      "command": "backtrace",
+      "output": "backtrace\n#0 totalQuantities fixtures/phase2/format.js:4:2\n#1 (anonymous) fixtures/phase2/debug-demo.js:9:15\n#2 (anonymous) node:internal/modules/cjs/loader:1926:13\n#3 (anonymous) node:internal/modules/cjs/loader:2060:9\n#4 (anonymous) node:internal/modules/cjs/loader:1651:31\n#5 (anonymous) node:internal/modules/cjs/loader:1443:11\n#6 wrapModuleLoad node:internal/modules/cjs/loader:261:18\n#7 executeUserEntryPoint node:internal/modules/run_main:154:4\n#8 (anonymous) node:internal/main/run_main_module:33:46"
+    }
+  ],
+  "isolated_patch": [
+    {
+      "mode": "healthy",
+      "exit": 0,
+      "result": "{\"quantity\":2,\"total\":2}\n{\"quantity\":3,\"total\":5}\nactual=5 expected=5"
+    },
+    {
+      "mode": "faulty",
+      "exit": 0,
+      "result": "{\"quantity\":2,\"total\":2}\n{\"quantity\":3,\"total\":5}\nactual=5 expected=5"
+    },
+    {
+      "mode": "exception",
+      "exit": 1,
+      "result": "TypeError"
+    }
+  ]
+}

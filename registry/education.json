@@ -12,7 +12,8 @@
     "caution": "文言と配列は環境差あり",
     "status": "Webで実操作確認済み",
     "destination": "programming-learning-lab",
-    "priority": 1
+    "priority": 1,
+    "check": "名称だけ分かる操作を探すとき、どの画面を開きますか？"
   },
   {
     "id": "EDU-002",
@@ -27,7 +28,8 @@
     "caution": "意図しない一致を確認",
     "status": "未調査",
     "destination": "programming-learning-lab",
-    "priority": 3
+    "priority": 3,
+    "check": "同じ文字列でも変更したい箇所が限られるとき、何を確認しますか？"
   },
   {
     "id": "EDU-003",
@@ -42,7 +44,8 @@
     "caution": "同期・共有範囲を確認",
     "status": "公式資料確認済み",
     "destination": "programming-learning-lab",
-    "priority": 2
+    "priority": 2,
+    "check": "プロファイルを切り替えたあと、どの拡張が有効かはどこで見ますか？"
   },
   {
     "id": "EDU-004",
@@ -57,7 +60,8 @@
     "caution": "言語・Remote・管理設定",
     "status": "公式資料確認済み／設定UIの入口はWeb実測",
     "destination": "programming-learning-lab",
-    "priority": 2
+    "priority": 2,
+    "check": "UserとWorkspaceで異なる設定を指定した場合、どうやって実効値を確かめますか？"
   },
   {
     "id": "EDU-005",
@@ -72,7 +76,8 @@
     "caution": "作業ファイル以外のリソースは共有され得る",
     "status": "LinuxのGitで実測・同一環境3回",
     "destination": "programming-learning-lab",
-    "priority": 1
+    "priority": 1,
+    "check": "別worktree同士で同じ行を変更すると、どこで問題が現れますか？"
   },
   {
     "id": "EDU-006",
@@ -87,7 +92,8 @@
     "caution": "契約・版・権限差",
     "status": "公式資料確認済み／認証済み操作未実施",
     "destination": "Gemini-toranomaki",
-    "priority": 2
+    "priority": 2,
+    "check": "Agents windowと元のエディターを切り替えたとき、どの作業領域を見ていますか？"
   },
   {
     "id": "EDU-007",
@@ -102,7 +108,8 @@
     "caution": "Experimental、組織管理、利用枠",
     "status": "公式資料確認済み",
     "destination": "Gemini-toranomaki",
-    "priority": 3
+    "priority": 3,
+    "check": "Codexのハーネスと拡張を区別するために、どの入口を記録しますか？"
   },
   {
     "id": "EDU-008",
@@ -117,7 +124,8 @@
     "caution": "共有仕様と実行権限を確認",
     "status": "未調査",
     "destination": "Gemini-toranomaki",
-    "priority": 4
+    "priority": 4,
+    "check": "別製品にSkillを持ち込むとき、どの読込条件を確認しますか？"
   },
   {
     "id": "EDU-009",
@@ -132,7 +140,8 @@
     "caution": "適用するプロバイダーと版の差",
     "status": "未調査",
     "destination": "Gemini-toranomaki",
-    "priority": 4
+    "priority": 4,
+    "check": "Agent PluginにMCPを含めるとき、どこで実行されるかをどう確認しますか？"
   },
   {
     "id": "EDU-010",
@@ -147,6 +156,87 @@
     "caution": "実AI並列と技術審査は個別に検証",
     "status": "Git作業領域の対照確認済み／実AI並列未実施",
     "destination": "Gemini-toranomaki",
-    "priority": 3
+    "priority": 3,
+    "check": "別の審査担当は、何の版を固定して再実行する必要がありますか？"
+  },
+  {
+    "id": "EDU-011",
+    "title": "別worktreeの変更と統合",
+    "audience": "Gitを使い始めた人",
+    "prerequisites": "commitとbranch",
+    "objective": "異なる行と同一行の統合結果を説明する",
+    "difficulty": "初級",
+    "research_id": "VPL-004",
+    "example": "合成ファイルの担当を左右に分ける",
+    "exercise": "同じ見出しを変え、競合を中止して再試行する",
+    "check": "worktreeを分けても同じ行が競合する理由は？",
+    "caution": "環境・版・検証状態を確認してから教材へ採用",
+    "status": "Work CloudでAI担当2体を実測",
+    "destination": "programming-learning-lab",
+    "priority": 2
+  },
+  {
+    "id": "EDU-012",
+    "title": "Tasksから同じ検証を呼ぶ",
+    "audience": "VS Code初級",
+    "prerequisites": "Pythonと端末の起動",
+    "objective": "実行経路と終了コードを照合できる",
+    "difficulty": "初級",
+    "research_id": "VPL-005",
+    "example": "台帳検証を直接CLIで実行する",
+    "exercise": "同じ操作をTasksから呼び、出力を比較する",
+    "check": "2経路の結果を同じと判断するには何を見ますか？",
+    "caution": "環境・版・検証状態を確認してから教材へ採用",
+    "status": "直接CLI確認。Tasks／PowerShell実機待ち",
+    "destination": "programming-learning-lab",
+    "priority": 2
+  },
+  {
+    "id": "EDU-013",
+    "title": "ログ・デバッガーで欠けた行を探す",
+    "audience": "JavaScript初級",
+    "prerequisites": "配列とfor",
+    "objective": "呼出元と入力の変化から故障箇所を説明する",
+    "difficulty": "初級",
+    "research_id": "VPL-006",
+    "example": "故障経路で総数を確認する",
+    "exercise": "正しい入力と故障時の入力を比べ、回帰を実行する",
+    "check": "ループ手前でどの変数を見ると、欠けた1行に気づけますか？",
+    "caution": "環境・版・検証状態を確認してから教材へ採用",
+    "status": "Node CLI・inspector対照。VS Code画面は未検証",
+    "destination": "programming-learning-lab",
+    "priority": 2
+  },
+  {
+    "id": "EDU-014",
+    "title": "AI向け読み取り手順を設計する",
+    "audience": "AIを使い始めた開発者",
+    "prerequisites": "台帳とJSONの基礎",
+    "objective": "前提・許可範囲・失敗時の引継ぎを書く",
+    "difficulty": "初級",
+    "research_id": "VPL-007",
+    "example": "台帳検証の最小Skillを読む",
+    "exercise": "別製品で読込条件だけを確認する",
+    "check": "Skillの指示でOSの操作権限は変わりますか？",
+    "caution": "環境・版・検証状態を確認してから教材へ採用",
+    "status": "公式資料と合成試作確認。製品での読込未検証",
+    "destination": "Gemini-toranomaki",
+    "priority": 2
+  },
+  {
+    "id": "EDU-015",
+    "title": "承認から停止・再開までを追う",
+    "audience": "AIエージェント初級",
+    "prerequisites": "VS Codeでフォルダーを開く",
+    "objective": "承認対象と保存済み差分を確認する",
+    "difficulty": "初級",
+    "research_id": "VPL-008",
+    "example": "合成セッションの開始と承認",
+    "exercise": "承認拒否、停止、再開、アプリ再起動で状態を記録する",
+    "check": "停止した直後、どこで変更済みのファイルを確かめますか？",
+    "caution": "環境・版・検証状態を確認してから教材へ採用",
+    "status": "模擬展示のみ。認証済み実機待ち",
+    "destination": "Gemini-toranomaki",
+    "priority": 2
   }
 ]
